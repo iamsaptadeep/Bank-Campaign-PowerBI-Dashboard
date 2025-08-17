@@ -1,0 +1,1001 @@
+job,education,age_group,month,month_num,first_of_month,day_of_week,dow_num,total_contacts,conversions,conversion_rate_pct
+student,basic.9y,<25,sep,NULL,NULL,tue,2,2,2,100
+services,high.school,35 - 49,sep,NULL,NULL,wed,3,1,1,100
+unemployed,unknown,35 - 49,sep,NULL,NULL,wed,3,1,1,100
+retired,basic.4y,65+,sep,NULL,NULL,wed,3,2,2,100
+management,basic.6y,35 - 49,sep,NULL,NULL,thu,4,2,2,100
+admin.,high.school,25 - 34,sep,NULL,NULL,fri,5,3,3,100
+management,university.degree,35 - 49,sep,NULL,NULL,mon,1,1,1,100
+entrepreneur,university.degree,50 - 64,sep,NULL,NULL,tue,2,2,2,100
+retired,basic.4y,50 - 64,sep,NULL,NULL,tue,2,1,1,100
+technician,university.degree,<25,sep,NULL,NULL,tue,2,1,1,100
+admin.,university.degree,<25,sep,NULL,NULL,tue,2,1,1,100
+self-employed,high.school,35 - 49,sep,NULL,NULL,fri,5,1,1,100
+technician,university.degree,35 - 49,sep,NULL,NULL,tue,2,1,1,100
+self-employed,university.degree,50 - 64,sep,NULL,NULL,tue,2,1,1,100
+services,professional.course,<25,sep,NULL,NULL,tue,2,2,2,100
+unemployed,basic.9y,<25,oct,NULL,NULL,thu,4,1,1,100
+retired,professional.course,65+,oct,NULL,NULL,fri,5,1,1,100
+retired,professional.course,65+,oct,NULL,NULL,tue,2,3,3,100
+unknown,unknown,50 - 64,oct,NULL,NULL,wed,3,1,1,100
+self-employed,university.degree,25 - 34,oct,NULL,NULL,wed,3,1,1,100
+management,basic.9y,35 - 49,oct,NULL,NULL,thu,4,1,1,100
+student,university.degree,35 - 49,oct,NULL,NULL,tue,2,1,1,100
+student,high.school,<25,oct,NULL,NULL,tue,2,4,4,100
+technician,high.school,25 - 34,oct,NULL,NULL,wed,3,2,2,100
+retired,unknown,65+,oct,NULL,NULL,wed,3,1,1,100
+management,university.degree,25 - 34,oct,NULL,NULL,wed,3,3,3,100
+services,professional.course,35 - 49,oct,NULL,NULL,thu,4,1,1,100
+management,university.degree,35 - 49,oct,NULL,NULL,thu,4,3,3,100
+services,basic.9y,25 - 34,oct,NULL,NULL,fri,5,2,2,100
+student,high.school,<25,oct,NULL,NULL,fri,5,4,4,100
+technician,professional.course,50 - 64,oct,NULL,NULL,fri,5,1,1,100
+management,basic.6y,35 - 49,oct,NULL,NULL,tue,2,1,1,100
+admin.,high.school,50 - 64,oct,NULL,NULL,tue,2,4,4,100
+services,professional.course,25 - 34,oct,NULL,NULL,tue,2,1,1,100
+technician,basic.4y,50 - 64,oct,NULL,NULL,tue,2,1,1,100
+management,university.degree,<25,oct,NULL,NULL,tue,2,1,1,100
+blue-collar,basic.9y,25 - 34,oct,NULL,NULL,wed,3,1,1,100
+management,university.degree,65+,oct,NULL,NULL,thu,4,1,1,100
+retired,professional.course,50 - 64,oct,NULL,NULL,thu,4,2,2,100
+admin.,university.degree,<25,oct,NULL,NULL,thu,4,1,1,100
+admin.,high.school,50 - 64,oct,NULL,NULL,fri,5,2,2,100
+technician,university.degree,<25,oct,NULL,NULL,fri,5,1,1,100
+student,basic.9y,<25,oct,NULL,NULL,fri,5,2,2,100
+admin.,high.school,25 - 34,oct,NULL,NULL,fri,5,2,2,100
+admin.,university.degree,65+,oct,NULL,NULL,tue,2,1,1,100
+housemaid,high.school,50 - 64,oct,NULL,NULL,tue,2,1,1,100
+retired,basic.6y,65+,oct,NULL,NULL,thu,4,1,1,100
+admin.,basic.4y,65+,oct,NULL,NULL,thu,4,1,1,100
+technician,high.school,35 - 49,oct,NULL,NULL,thu,4,3,3,100
+blue-collar,basic.9y,50 - 64,oct,NULL,NULL,thu,4,1,1,100
+student,high.school,25 - 34,oct,NULL,NULL,fri,5,5,5,100
+self-employed,university.degree,35 - 49,oct,NULL,NULL,fri,5,1,1,100
+technician,basic.9y,50 - 64,oct,NULL,NULL,fri,5,1,1,100
+student,basic.6y,<25,oct,NULL,NULL,fri,5,1,1,100
+management,basic.6y,50 - 64,nov,NULL,NULL,mon,1,1,1,100
+retired,professional.course,65+,nov,NULL,NULL,tue,2,2,2,100
+unemployed,basic.9y,25 - 34,nov,NULL,NULL,tue,2,1,1,100
+technician,professional.course,<25,nov,NULL,NULL,tue,2,1,1,100
+retired,university.degree,65+,nov,NULL,NULL,thu,4,3,3,100
+retired,basic.6y,65+,nov,NULL,NULL,thu,4,1,1,100
+retired,high.school,65+,nov,NULL,NULL,mon,1,3,3,100
+unemployed,high.school,<25,nov,NULL,NULL,mon,1,1,1,100
+unknown,unknown,65+,nov,NULL,NULL,mon,1,2,2,100
+retired,basic.4y,65+,nov,NULL,NULL,mon,1,4,4,100
+housemaid,basic.4y,65+,nov,NULL,NULL,tue,2,1,1,100
+retired,basic.6y,65+,nov,NULL,NULL,wed,3,2,2,100
+student,university.degree,<25,nov,NULL,NULL,wed,3,1,1,100
+housemaid,basic.4y,50 - 64,nov,NULL,NULL,wed,3,2,2,100
+retired,unknown,65+,nov,NULL,NULL,fri,5,3,3,100
+technician,unknown,25 - 34,nov,NULL,NULL,fri,5,1,1,100
+retired,university.degree,65+,nov,NULL,NULL,fri,5,2,2,100
+management,unknown,35 - 49,nov,NULL,NULL,fri,5,1,1,100
+student,high.school,<25,nov,NULL,NULL,fri,5,1,1,100
+housemaid,basic.4y,25 - 34,nov,NULL,NULL,tue,2,1,1,100
+technician,university.degree,35 - 49,dec,NULL,NULL,wed,3,2,2,100
+unemployed,high.school,50 - 64,dec,NULL,NULL,wed,3,1,1,100
+technician,university.degree,25 - 34,dec,NULL,NULL,thu,4,1,1,100
+technician,high.school,50 - 64,dec,NULL,NULL,thu,4,1,1,100
+unknown,basic.9y,50 - 64,dec,NULL,NULL,thu,4,1,1,100
+retired,high.school,50 - 64,dec,NULL,NULL,thu,4,1,1,100
+admin.,high.school,35 - 49,dec,NULL,NULL,thu,4,1,1,100
+technician,high.school,50 - 64,dec,NULL,NULL,mon,1,2,2,100
+blue-collar,high.school,50 - 64,dec,NULL,NULL,mon,1,1,1,100
+technician,university.degree,35 - 49,dec,NULL,NULL,mon,1,1,1,100
+admin.,university.degree,50 - 64,dec,NULL,NULL,wed,3,1,1,100
+services,university.degree,35 - 49,dec,NULL,NULL,wed,3,1,1,100
+self-employed,university.degree,25 - 34,dec,NULL,NULL,wed,3,1,1,100
+admin.,high.school,25 - 34,dec,NULL,NULL,wed,3,1,1,100
+retired,professional.course,65+,dec,NULL,NULL,wed,3,1,1,100
+self-employed,university.degree,35 - 49,dec,NULL,NULL,wed,3,1,1,100
+admin.,university.degree,25 - 34,dec,NULL,NULL,wed,3,1,1,100
+management,unknown,65+,dec,NULL,NULL,wed,3,2,2,100
+management,unknown,35 - 49,dec,NULL,NULL,wed,3,1,1,100
+retired,basic.4y,50 - 64,dec,NULL,NULL,thu,4,2,2,100
+admin.,professional.course,50 - 64,dec,NULL,NULL,thu,4,1,1,100
+unemployed,basic.4y,25 - 34,dec,NULL,NULL,thu,4,1,1,100
+housemaid,professional.course,50 - 64,dec,NULL,NULL,fri,5,1,1,100
+technician,unknown,50 - 64,dec,NULL,NULL,mon,1,1,1,100
+retired,high.school,65+,dec,NULL,NULL,tue,2,3,3,100
+retired,professional.course,50 - 64,dec,NULL,NULL,tue,2,1,1,100
+blue-collar,basic.4y,50 - 64,dec,NULL,NULL,tue,2,1,1,100
+services,basic.9y,50 - 64,dec,NULL,NULL,wed,3,1,1,100
+retired,high.school,50 - 64,dec,NULL,NULL,wed,3,1,1,100
+student,basic.9y,<25,dec,NULL,NULL,thu,4,1,1,100
+unemployed,high.school,35 - 49,dec,NULL,NULL,fri,5,1,1,100
+technician,high.school,50 - 64,dec,NULL,NULL,fri,5,1,1,100
+entrepreneur,basic.9y,50 - 64,dec,NULL,NULL,fri,5,1,1,100
+management,unknown,35 - 49,dec,NULL,NULL,mon,1,1,1,100
+technician,university.degree,25 - 34,dec,NULL,NULL,mon,1,1,1,100
+admin.,professional.course,25 - 34,dec,NULL,NULL,mon,1,1,1,100
+admin.,university.degree,50 - 64,dec,NULL,NULL,tue,2,1,1,100
+retired,university.degree,50 - 64,dec,NULL,NULL,wed,3,1,1,100
+technician,professional.course,<25,dec,NULL,NULL,mon,1,1,1,100
+unemployed,professional.course,35 - 49,dec,NULL,NULL,mon,1,1,1,100
+unemployed,university.degree,35 - 49,dec,NULL,NULL,mon,1,1,1,100
+self-employed,university.degree,25 - 34,dec,NULL,NULL,mon,1,1,1,100
+management,university.degree,35 - 49,dec,NULL,NULL,mon,1,1,1,100
+self-employed,university.degree,35 - 49,dec,NULL,NULL,mon,1,1,1,100
+blue-collar,basic.9y,35 - 49,dec,NULL,NULL,tue,2,1,1,100
+blue-collar,professional.course,50 - 64,dec,NULL,NULL,wed,3,1,1,100
+technician,high.school,50 - 64,mar,NULL,NULL,tue,2,1,1,100
+blue-collar,basic.6y,25 - 34,mar,NULL,NULL,tue,2,1,1,100
+services,high.school,35 - 49,mar,NULL,NULL,tue,2,1,1,100
+student,basic.9y,<25,mar,NULL,NULL,wed,3,2,2,100
+blue-collar,high.school,35 - 49,mar,NULL,NULL,wed,3,3,3,100
+admin.,university.degree,<25,mar,NULL,NULL,wed,3,1,1,100
+management,university.degree,35 - 49,mar,NULL,NULL,wed,3,1,1,100
+services,high.school,50 - 64,mar,NULL,NULL,thu,4,1,1,100
+blue-collar,high.school,25 - 34,mar,NULL,NULL,fri,5,1,1,100
+unemployed,high.school,25 - 34,mar,NULL,NULL,fri,5,1,1,100
+entrepreneur,professional.course,25 - 34,mar,NULL,NULL,fri,5,1,1,100
+technician,university.degree,50 - 64,mar,NULL,NULL,fri,5,1,1,100
+self-employed,university.degree,35 - 49,mar,NULL,NULL,mon,1,1,1,100
+admin.,unknown,25 - 34,mar,NULL,NULL,mon,1,3,3,100
+blue-collar,basic.4y,50 - 64,mar,NULL,NULL,mon,1,1,1,100
+self-employed,university.degree,25 - 34,mar,NULL,NULL,mon,1,2,2,100
+retired,university.degree,50 - 64,mar,NULL,NULL,tue,2,2,2,100
+blue-collar,basic.6y,35 - 49,mar,NULL,NULL,tue,2,1,1,100
+blue-collar,professional.course,25 - 34,mar,NULL,NULL,tue,2,2,2,100
+unemployed,university.degree,50 - 64,mar,NULL,NULL,tue,2,1,1,100
+blue-collar,high.school,35 - 49,mar,NULL,NULL,tue,2,1,1,100
+unemployed,high.school,25 - 34,mar,NULL,NULL,wed,3,1,1,100
+self-employed,university.degree,35 - 49,mar,NULL,NULL,wed,3,1,1,100
+admin.,high.school,50 - 64,mar,NULL,NULL,wed,3,1,1,100
+services,high.school,35 - 49,mar,NULL,NULL,thu,4,1,1,100
+self-employed,professional.course,25 - 34,mar,NULL,NULL,thu,4,1,1,100
+student,high.school,<25,mar,NULL,NULL,fri,5,1,1,100
+housemaid,high.school,35 - 49,mar,NULL,NULL,fri,5,1,1,100
+services,university.degree,25 - 34,mar,NULL,NULL,fri,5,2,2,100
+retired,professional.course,65+,mar,NULL,NULL,mon,1,1,1,100
+admin.,professional.course,25 - 34,mar,NULL,NULL,mon,1,1,1,100
+unemployed,university.degree,25 - 34,mar,NULL,NULL,tue,2,1,1,100
+self-employed,university.degree,35 - 49,mar,NULL,NULL,tue,2,1,1,100
+student,high.school,<25,mar,NULL,NULL,wed,3,1,1,100
+technician,basic.9y,50 - 64,mar,NULL,NULL,wed,3,1,1,100
+blue-collar,basic.9y,50 - 64,mar,NULL,NULL,thu,4,1,1,100
+admin.,professional.course,35 - 49,mar,NULL,NULL,thu,4,1,1,100
+unemployed,basic.9y,50 - 64,mar,NULL,NULL,mon,1,1,1,100
+technician,high.school,35 - 49,mar,NULL,NULL,mon,1,2,2,100
+student,unknown,25 - 34,mar,NULL,NULL,tue,2,2,2,100
+admin.,unknown,25 - 34,mar,NULL,NULL,tue,2,1,1,100
+student,unknown,25 - 34,mar,NULL,NULL,thu,4,2,2,100
+technician,university.degree,35 - 49,mar,NULL,NULL,thu,4,1,1,100
+retired,unknown,65+,mar,NULL,NULL,thu,4,1,1,100
+housemaid,basic.4y,65+,mar,NULL,NULL,fri,5,1,1,100
+management,university.degree,50 - 64,mar,NULL,NULL,mon,1,1,1,100
+blue-collar,basic.4y,35 - 49,mar,NULL,NULL,mon,1,1,1,100
+self-employed,professional.course,35 - 49,mar,NULL,NULL,tue,2,1,1,100
+unemployed,basic.4y,50 - 64,mar,NULL,NULL,wed,3,2,2,100
+housemaid,basic.4y,50 - 64,apr,NULL,NULL,thu,4,1,1,100
+housemaid,professional.course,50 - 64,apr,NULL,NULL,thu,4,1,1,100
+student,basic.4y,<25,apr,NULL,NULL,tue,2,2,2,100
+entrepreneur,basic.4y,50 - 64,apr,NULL,NULL,tue,2,1,1,100
+admin.,basic.9y,35 - 49,apr,NULL,NULL,wed,3,1,1,100
+services,professional.course,35 - 49,apr,NULL,NULL,thu,4,1,1,100
+retired,university.degree,65+,apr,NULL,NULL,fri,5,1,1,100
+technician,university.degree,50 - 64,apr,NULL,NULL,fri,5,1,1,100
+retired,high.school,65+,apr,NULL,NULL,tue,2,1,1,100
+management,unknown,35 - 49,apr,NULL,NULL,tue,2,2,2,100
+unemployed,basic.9y,50 - 64,apr,NULL,NULL,thu,4,1,1,100
+housemaid,university.degree,50 - 64,apr,NULL,NULL,thu,4,1,1,100
+retired,high.school,65+,apr,NULL,NULL,thu,4,1,1,100
+admin.,unknown,50 - 64,apr,NULL,NULL,wed,3,3,3,100
+admin.,unknown,25 - 34,apr,NULL,NULL,wed,3,1,1,100
+services,unknown,25 - 34,apr,NULL,NULL,thu,4,2,2,100
+student,unknown,<25,may,NULL,NULL,tue,2,4,4,100
+blue-collar,unknown,65+,may,NULL,NULL,wed,3,1,1,100
+retired,basic.4y,65+,may,NULL,NULL,thu,4,1,1,100
+management,unknown,50 - 64,may,NULL,NULL,thu,4,1,1,100
+admin.,university.degree,65+,may,NULL,NULL,fri,5,1,1,100
+admin.,basic.4y,65+,may,NULL,NULL,fri,5,1,1,100
+retired,university.degree,65+,may,NULL,NULL,tue,2,1,1,100
+unemployed,high.school,50 - 64,may,NULL,NULL,tue,2,1,1,100
+unemployed,high.school,<25,may,NULL,NULL,mon,1,2,2,100
+retired,basic.4y,65+,may,NULL,NULL,tue,2,1,1,100
+retired,high.school,65+,may,NULL,NULL,wed,3,2,2,100
+retired,unknown,65+,may,NULL,NULL,wed,3,1,1,100
+housemaid,basic.4y,65+,jun,NULL,NULL,tue,2,2,2,100
+unemployed,professional.course,25 - 34,jun,NULL,NULL,wed,3,1,1,100
+management,basic.6y,50 - 64,jun,NULL,NULL,tue,2,1,1,100
+retired,unknown,65+,jun,NULL,NULL,thu,4,2,2,100
+unknown,unknown,65+,jun,NULL,NULL,thu,4,1,1,100
+blue-collar,basic.4y,65+,jun,NULL,NULL,fri,5,1,1,100
+student,basic.6y,<25,jun,NULL,NULL,fri,5,1,1,100
+retired,basic.4y,65+,jun,NULL,NULL,fri,5,1,1,100
+retired,professional.course,65+,jun,NULL,NULL,tue,2,2,2,100
+retired,basic.9y,65+,jun,NULL,NULL,wed,3,1,1,100
+retired,basic.4y,65+,jun,NULL,NULL,wed,3,1,1,100
+retired,university.degree,65+,jul,NULL,NULL,thu,4,1,1,100
+services,professional.course,<25,jul,NULL,NULL,tue,2,2,2,100
+retired,university.degree,65+,jul,NULL,NULL,tue,2,2,2,100
+retired,high.school,65+,jul,NULL,NULL,tue,2,2,2,100
+services,unknown,25 - 34,jul,NULL,NULL,thu,4,1,1,100
+retired,basic.4y,65+,jul,NULL,NULL,thu,4,4,4,100
+unemployed,basic.4y,50 - 64,jul,NULL,NULL,mon,1,1,1,100
+student,unknown,<25,jul,NULL,NULL,tue,2,2,2,100
+housemaid,basic.4y,65+,jul,NULL,NULL,wed,3,1,1,100
+management,basic.4y,50 - 64,jul,NULL,NULL,fri,5,1,1,100
+unknown,university.degree,35 - 49,jul,NULL,NULL,fri,5,2,2,100
+technician,high.school,50 - 64,jul,NULL,NULL,mon,1,1,1,100
+management,university.degree,65+,jul,NULL,NULL,mon,1,1,1,100
+retired,university.degree,65+,jul,NULL,NULL,mon,1,2,2,100
+technician,professional.course,<25,jul,NULL,NULL,mon,1,1,1,100
+student,professional.course,<25,jul,NULL,NULL,wed,3,2,2,100
+self-employed,unknown,25 - 34,jul,NULL,NULL,wed,3,1,1,100
+unknown,unknown,65+,jul,NULL,NULL,thu,4,1,1,100
+retired,basic.9y,65+,jul,NULL,NULL,fri,5,1,1,100
+retired,unknown,65+,aug,NULL,NULL,tue,2,2,2,100
+blue-collar,professional.course,25 - 34,aug,NULL,NULL,wed,3,1,1,100
+management,unknown,65+,aug,NULL,NULL,fri,5,1,1,100
+services,university.degree,25 - 34,aug,NULL,NULL,mon,1,1,1,100
+technician,basic.9y,50 - 64,aug,NULL,NULL,mon,1,1,1,100
+admin.,university.degree,65+,aug,NULL,NULL,wed,3,1,1,100
+housemaid,professional.course,65+,aug,NULL,NULL,thu,4,1,1,100
+technician,unknown,65+,aug,NULL,NULL,thu,4,1,1,100
+retired,high.school,35 - 49,aug,NULL,NULL,mon,1,1,1,100
+admin.,university.degree,50 - 64,sep,NULL,NULL,wed,3,1,1,100
+blue-collar,high.school,35 - 49,sep,NULL,NULL,wed,3,2,2,100
+retired,university.degree,50 - 64,sep,NULL,NULL,thu,4,2,2,100
+unemployed,basic.9y,35 - 49,sep,NULL,NULL,fri,5,1,1,100
+admin.,university.degree,<25,sep,NULL,NULL,mon,1,1,1,100
+entrepreneur,university.degree,35 - 49,sep,NULL,NULL,mon,1,1,1,100
+management,university.degree,35 - 49,sep,NULL,NULL,tue,2,3,3,100
+services,university.degree,35 - 49,sep,NULL,NULL,wed,3,1,1,100
+blue-collar,basic.4y,25 - 34,sep,NULL,NULL,wed,3,2,2,100
+admin.,professional.course,50 - 64,sep,NULL,NULL,thu,4,1,1,100
+unemployed,professional.course,35 - 49,sep,NULL,NULL,thu,4,2,2,100
+technician,basic.9y,25 - 34,sep,NULL,NULL,thu,4,1,1,100
+technician,professional.course,<25,sep,NULL,NULL,fri,5,1,1,100
+retired,basic.4y,50 - 64,sep,NULL,NULL,fri,5,1,1,100
+retired,high.school,65+,sep,NULL,NULL,mon,1,1,1,100
+admin.,high.school,50 - 64,sep,NULL,NULL,tue,2,1,1,100
+admin.,professional.course,25 - 34,sep,NULL,NULL,tue,2,2,2,100
+student,basic.4y,<25,sep,NULL,NULL,wed,3,1,1,100
+student,professional.course,<25,sep,NULL,NULL,wed,3,2,2,100
+entrepreneur,professional.course,35 - 49,sep,NULL,NULL,wed,3,1,1,100
+student,basic.6y,<25,sep,NULL,NULL,thu,4,2,2,100
+unemployed,high.school,35 - 49,sep,NULL,NULL,thu,4,1,1,100
+student,high.school,25 - 34,sep,NULL,NULL,thu,4,1,1,100
+admin.,university.degree,<25,sep,NULL,NULL,thu,4,2,2,100
+technician,unknown,25 - 34,sep,NULL,NULL,thu,4,1,1,100
+student,basic.9y,<25,sep,NULL,NULL,thu,4,1,1,100
+management,university.degree,35 - 49,sep,NULL,NULL,fri,5,1,1,100
+technician,university.degree,35 - 49,sep,NULL,NULL,fri,5,1,1,100
+student,high.school,25 - 34,sep,NULL,NULL,mon,1,1,1,100
+technician,basic.9y,25 - 34,sep,NULL,NULL,wed,3,2,2,100
+student,high.school,<25,sep,NULL,NULL,thu,4,1,1,100
+unemployed,unknown,25 - 34,sep,NULL,NULL,fri,5,1,1,100
+student,unknown,25 - 34,sep,NULL,NULL,fri,5,1,1,100
+services,basic.6y,35 - 49,sep,NULL,NULL,mon,1,1,1,100
+unemployed,professional.course,35 - 49,sep,NULL,NULL,mon,1,1,1,100
+admin.,unknown,35 - 49,sep,NULL,NULL,wed,3,1,1,100
+blue-collar,basic.6y,25 - 34,oct,NULL,NULL,wed,3,1,1,100
+technician,professional.course,35 - 49,oct,NULL,NULL,wed,3,2,2,100
+self-employed,professional.course,<25,oct,NULL,NULL,wed,3,1,1,100
+unemployed,basic.4y,50 - 64,oct,NULL,NULL,fri,5,1,1,100
+blue-collar,high.school,25 - 34,oct,NULL,NULL,tue,2,2,2,100
+admin.,high.school,50 - 64,oct,NULL,NULL,wed,3,1,1,100
+blue-collar,professional.course,50 - 64,oct,NULL,NULL,thu,4,1,1,100
+admin.,university.degree,<25,oct,NULL,NULL,fri,5,1,1,100
+technician,university.degree,35 - 49,oct,NULL,NULL,tue,2,1,1,100
+entrepreneur,university.degree,50 - 64,oct,NULL,NULL,tue,2,1,1,100
+housemaid,university.degree,35 - 49,oct,NULL,NULL,thu,4,3,3,100
+blue-collar,high.school,<25,oct,NULL,NULL,thu,4,1,1,100
+retired,high.school,65+,oct,NULL,NULL,fri,5,1,1,100
+unemployed,high.school,35 - 49,oct,NULL,NULL,mon,1,1,1,100
+student,university.degree,25 - 34,oct,NULL,NULL,wed,3,1,1,100
+technician,university.degree,<25,nov,NULL,NULL,tue,2,1,1,100
+student,basic.4y,<25,nov,NULL,NULL,tue,2,1,1,100
+housemaid,professional.course,65+,nov,NULL,NULL,mon,1,1,1,100
+admin.,basic.9y,<25,may,NULL,NULL,mon,1,1,1,100
+unknown,unknown,25 - 34,may,NULL,NULL,tue,2,1,1,100
+services,basic.4y,50 - 64,may,NULL,NULL,wed,3,1,1,100
+unknown,high.school,25 - 34,jun,NULL,NULL,wed,3,1,1,100
+housemaid,high.school,35 - 49,jun,NULL,NULL,wed,3,1,1,100
+management,basic.9y,50 - 64,jun,NULL,NULL,tue,2,1,1,100
+unemployed,basic.9y,25 - 34,jun,NULL,NULL,wed,3,1,1,100
+unemployed,basic.6y,35 - 49,jun,NULL,NULL,mon,1,1,1,100
+admin.,high.school,<25,jun,NULL,NULL,tue,2,1,1,100
+management,unknown,35 - 49,jun,NULL,NULL,thu,4,1,1,100
+unknown,unknown,50 - 64,jun,NULL,NULL,thu,4,1,1,100
+admin.,basic.4y,50 - 64,jun,NULL,NULL,fri,5,1,1,100
+entrepreneur,high.school,50 - 64,jun,NULL,NULL,thu,4,1,1,100
+housemaid,unknown,50 - 64,jun,NULL,NULL,mon,1,1,1,100
+entrepreneur,basic.9y,25 - 34,jun,NULL,NULL,mon,1,1,1,100
+entrepreneur,basic.9y,25 - 34,jun,NULL,NULL,tue,2,1,1,100
+retired,basic.9y,50 - 64,jun,NULL,NULL,wed,3,1,1,100
+student,university.degree,35 - 49,jun,NULL,NULL,thu,4,1,1,100
+retired,university.degree,50 - 64,jun,NULL,NULL,thu,4,1,1,100
+entrepreneur,basic.6y,25 - 34,jul,NULL,NULL,mon,1,1,1,100
+technician,basic.9y,35 - 49,jul,NULL,NULL,fri,5,1,1,100
+admin.,basic.9y,<25,jul,NULL,NULL,mon,1,1,1,100
+entrepreneur,university.degree,<25,jul,NULL,NULL,tue,2,1,1,100
+housemaid,basic.9y,25 - 34,jul,NULL,NULL,tue,2,1,1,100
+technician,basic.6y,25 - 34,jul,NULL,NULL,tue,2,1,1,100
+services,professional.course,25 - 34,jul,NULL,NULL,fri,5,1,1,100
+technician,basic.4y,35 - 49,jul,NULL,NULL,mon,1,1,1,100
+technician,basic.4y,50 - 64,jul,NULL,NULL,thu,4,1,1,100
+unemployed,basic.4y,50 - 64,jul,NULL,NULL,thu,4,1,1,100
+admin.,unknown,35 - 49,jul,NULL,NULL,fri,5,2,2,100
+technician,high.school,35 - 49,oct,NULL,NULL,tue,2,1,1,100
+blue-collar,basic.6y,25 - 34,oct,NULL,NULL,tue,2,1,1,100
+entrepreneur,university.degree,25 - 34,oct,NULL,NULL,tue,2,1,1,100
+admin.,basic.4y,50 - 64,jul,NULL,NULL,mon,1,1,1,100
+blue-collar,high.school,25 - 34,oct,NULL,NULL,wed,3,1,1,100
+self-employed,university.degree,35 - 49,oct,NULL,NULL,thu,4,1,1,100
+entrepreneur,basic.9y,50 - 64,aug,NULL,NULL,tue,2,1,1,100
+technician,high.school,50 - 64,oct,NULL,NULL,thu,4,1,1,100
+blue-collar,high.school,25 - 34,oct,NULL,NULL,thu,4,1,1,100
+entrepreneur,basic.4y,35 - 49,oct,NULL,NULL,fri,5,1,1,100
+management,university.degree,35 - 49,oct,NULL,NULL,fri,5,2,2,100
+unknown,unknown,35 - 49,nov,NULL,NULL,wed,3,1,1,100
+services,basic.6y,50 - 64,jul,NULL,NULL,wed,3,1,1,100
+entrepreneur,unknown,50 - 64,jul,NULL,NULL,wed,3,1,1,100
+admin.,basic.9y,25 - 34,nov,NULL,NULL,fri,5,1,1,100
+student,unknown,35 - 49,nov,NULL,NULL,mon,1,1,1,100
+retired,basic.9y,50 - 64,nov,NULL,NULL,mon,1,1,1,100
+housemaid,high.school,25 - 34,nov,NULL,NULL,wed,3,2,2,100
+entrepreneur,university.degree,35 - 49,aug,NULL,NULL,tue,2,2,2,100
+student,high.school,25 - 34,nov,NULL,NULL,thu,4,3,3,100
+self-employed,basic.9y,50 - 64,aug,NULL,NULL,fri,5,1,1,100
+entrepreneur,basic.9y,50 - 64,nov,NULL,NULL,wed,3,1,1,100
+unemployed,unknown,25 - 34,nov,NULL,NULL,wed,3,1,1,100
+entrepreneur,professional.course,50 - 64,aug,NULL,NULL,fri,5,1,1,100
+blue-collar,basic.9y,35 - 49,oct,NULL,NULL,fri,5,2,2,100
+unknown,unknown,50 - 64,oct,NULL,NULL,fri,5,1,1,100
+entrepreneur,university.degree,25 - 34,oct,NULL,NULL,fri,5,1,1,100
+self-employed,basic.4y,35 - 49,oct,NULL,NULL,fri,5,1,1,100
+entrepreneur,basic.6y,25 - 34,nov,NULL,NULL,mon,1,1,1,100
+admin.,university.degree,50 - 64,oct,NULL,NULL,tue,2,1,1,100
+housemaid,high.school,25 - 34,oct,NULL,NULL,tue,2,1,1,100
+services,high.school,35 - 49,oct,NULL,NULL,tue,2,1,1,100
+technician,high.school,35 - 49,oct,NULL,NULL,wed,3,1,1,100
+self-employed,high.school,35 - 49,oct,NULL,NULL,wed,3,1,1,100
+services,high.school,50 - 64,nov,NULL,NULL,thu,4,1,1,100
+blue-collar,unknown,35 - 49,nov,NULL,NULL,fri,5,1,1,100
+blue-collar,basic.4y,35 - 49,dec,NULL,NULL,mon,1,1,1,100
+blue-collar,professional.course,35 - 49,mar,NULL,NULL,mon,1,1,1,100
+admin.,high.school,25 - 34,mar,NULL,NULL,tue,2,3,3,100
+technician,professional.course,65+,mar,NULL,NULL,tue,2,1,1,100
+student,basic.9y,25 - 34,mar,NULL,NULL,tue,2,3,3,100
+services,high.school,35 - 49,mar,NULL,NULL,wed,3,2,2,100
+management,university.degree,25 - 34,mar,NULL,NULL,thu,4,4,4,100
+student,high.school,25 - 34,mar,NULL,NULL,thu,4,2,2,100
+technician,professional.course,25 - 34,mar,NULL,NULL,thu,4,2,2,100
+student,high.school,25 - 34,mar,NULL,NULL,fri,5,3,3,100
+retired,unknown,65+,mar,NULL,NULL,tue,2,1,1,100
+unemployed,university.degree,35 - 49,mar,NULL,NULL,tue,2,3,3,100
+admin.,high.school,<25,mar,NULL,NULL,wed,3,1,1,100
+retired,university.degree,65+,mar,NULL,NULL,wed,3,1,1,100
+admin.,high.school,35 - 49,mar,NULL,NULL,thu,4,3,3,100
+student,basic.6y,<25,mar,NULL,NULL,tue,2,2,2,100
+management,basic.9y,50 - 64,mar,NULL,NULL,wed,3,1,1,100
+admin.,university.degree,25 - 34,mar,NULL,NULL,wed,3,6,6,100
+blue-collar,basic.4y,50 - 64,mar,NULL,NULL,fri,5,1,1,100
+retired,university.degree,65+,mar,NULL,NULL,fri,5,1,1,100
+technician,university.degree,25 - 34,mar,NULL,NULL,fri,5,1,1,100
+admin.,high.school,50 - 64,mar,NULL,NULL,mon,1,1,1,100
+management,professional.course,65+,mar,NULL,NULL,tue,2,1,1,100
+blue-collar,basic.6y,25 - 34,apr,NULL,NULL,wed,3,2,2,100
+admin.,basic.6y,35 - 49,apr,NULL,NULL,wed,3,1,1,100
+student,unknown,<25,apr,NULL,NULL,wed,3,1,1,100
+blue-collar,university.degree,35 - 49,apr,NULL,NULL,thu,4,1,1,100
+retired,basic.4y,50 - 64,apr,NULL,NULL,mon,1,1,1,100
+retired,unknown,65+,apr,NULL,NULL,wed,3,1,1,100
+services,high.school,<25,apr,NULL,NULL,wed,3,1,1,100
+technician,basic.6y,35 - 49,apr,NULL,NULL,wed,3,1,1,100
+unemployed,basic.9y,25 - 34,apr,NULL,NULL,wed,3,1,1,100
+retired,unknown,50 - 64,apr,NULL,NULL,thu,4,1,1,100
+admin.,university.degree,<25,apr,NULL,NULL,fri,5,1,1,100
+retired,unknown,65+,apr,NULL,NULL,fri,5,1,1,100
+technician,high.school,35 - 49,sep,NULL,NULL,tue,2,1,1,100
+student,unknown,25 - 34,apr,NULL,NULL,fri,5,1,1,100
+housemaid,basic.6y,35 - 49,apr,NULL,NULL,fri,5,1,1,100
+housemaid,university.degree,50 - 64,apr,NULL,NULL,mon,1,1,1,100
+blue-collar,university.degree,35 - 49,apr,NULL,NULL,mon,1,1,1,100
+self-employed,university.degree,50 - 64,apr,NULL,NULL,tue,2,1,1,100
+housemaid,professional.course,35 - 49,apr,NULL,NULL,tue,2,2,2,100
+retired,professional.course,50 - 64,apr,NULL,NULL,tue,2,1,1,100
+services,high.school,25 - 34,apr,NULL,NULL,tue,2,2,2,100
+retired,basic.4y,50 - 64,apr,NULL,NULL,wed,3,3,3,100
+retired,university.degree,65+,apr,NULL,NULL,wed,3,1,1,100
+blue-collar,professional.course,50 - 64,apr,NULL,NULL,wed,3,1,1,100
+management,high.school,50 - 64,apr,NULL,NULL,fri,5,1,1,100
+unemployed,high.school,25 - 34,apr,NULL,NULL,mon,1,1,1,100
+management,university.degree,<25,apr,NULL,NULL,mon,1,1,1,100
+retired,basic.9y,65+,apr,NULL,NULL,thu,4,1,1,100
+student,professional.course,<25,apr,NULL,NULL,thu,4,1,1,100
+self-employed,professional.course,35 - 49,apr,NULL,NULL,thu,4,1,1,100
+blue-collar,university.degree,25 - 34,apr,NULL,NULL,thu,4,1,1,100
+unemployed,university.degree,25 - 34,apr,NULL,NULL,thu,4,2,2,100
+technician,high.school,50 - 64,apr,NULL,NULL,thu,4,1,1,100
+unemployed,high.school,50 - 64,apr,NULL,NULL,thu,4,1,1,100
+unknown,university.degree,25 - 34,apr,NULL,NULL,thu,4,1,1,100
+housemaid,professional.course,50 - 64,may,NULL,NULL,mon,1,1,1,100
+technician,university.degree,<25,may,NULL,NULL,mon,1,1,1,100
+retired,basic.4y,65+,may,NULL,NULL,mon,1,3,3,100
+technician,high.school,<25,may,NULL,NULL,mon,1,1,1,100
+self-employed,basic.9y,50 - 64,may,NULL,NULL,mon,1,1,1,100
+retired,high.school,25 - 34,may,NULL,NULL,tue,2,1,1,100
+student,basic.4y,25 - 34,may,NULL,NULL,mon,1,1,1,100
+admin.,basic.9y,<25,may,NULL,NULL,wed,3,1,1,100
+student,professional.course,25 - 34,may,NULL,NULL,fri,5,1,1,100
+technician,unknown,<25,may,NULL,NULL,tue,2,1,1,100
+retired,basic.9y,65+,jun,NULL,NULL,mon,1,1,1,100
+student,basic.9y,25 - 34,jun,NULL,NULL,tue,2,1,1,100
+student,unknown,<25,jun,NULL,NULL,wed,3,1,1,100
+admin.,university.degree,<25,jun,NULL,NULL,fri,5,1,1,100
+student,university.degree,25 - 34,jun,NULL,NULL,fri,5,1,1,100
+student,university.degree,<25,jun,NULL,NULL,fri,5,1,1,100
+student,unknown,25 - 34,jun,NULL,NULL,mon,1,1,1,100
+entrepreneur,basic.4y,25 - 34,jun,NULL,NULL,tue,2,1,1,100
+admin.,unknown,25 - 34,jun,NULL,NULL,tue,2,1,1,100
+self-employed,university.degree,<25,jun,NULL,NULL,fri,5,1,1,100
+technician,unknown,<25,jun,NULL,NULL,mon,1,1,1,100
+blue-collar,university.degree,25 - 34,jun,NULL,NULL,mon,1,1,1,100
+blue-collar,unknown,<25,jun,NULL,NULL,mon,1,1,1,100
+self-employed,unknown,<25,jul,NULL,NULL,thu,4,1,1,100
+unemployed,high.school,<25,jul,NULL,NULL,fri,5,1,1,100
+blue-collar,professional.course,35 - 49,jul,NULL,NULL,fri,5,1,1,100
+student,high.school,25 - 34,aug,NULL,NULL,tue,2,2,2,100
+student,high.school,<25,aug,NULL,NULL,wed,3,1,1,100
+services,university.degree,35 - 49,aug,NULL,NULL,fri,5,3,3,100
+retired,basic.6y,65+,aug,NULL,NULL,mon,1,1,1,100
+student,professional.course,25 - 34,aug,NULL,NULL,tue,2,1,1,100
+entrepreneur,university.degree,50 - 64,aug,NULL,NULL,tue,2,1,1,100
+retired,illiterate,65+,aug,NULL,NULL,tue,2,1,1,100
+admin.,basic.9y,50 - 64,aug,NULL,NULL,wed,3,2,2,100
+student,basic.4y,<25,aug,NULL,NULL,wed,3,2,2,100
+blue-collar,professional.course,25 - 34,aug,NULL,NULL,thu,4,1,1,100
+blue-collar,basic.9y,25 - 34,aug,NULL,NULL,thu,4,1,1,100
+technician,basic.6y,35 - 49,aug,NULL,NULL,thu,4,1,1,100
+student,basic.6y,<25,aug,NULL,NULL,thu,4,1,1,100
+management,basic.6y,35 - 49,aug,NULL,NULL,thu,4,1,1,100
+blue-collar,basic.6y,25 - 34,aug,NULL,NULL,fri,5,1,1,100
+technician,professional.course,<25,aug,NULL,NULL,mon,1,1,1,100
+retired,basic.9y,65+,aug,NULL,NULL,mon,1,1,1,100
+student,professional.course,<25,aug,NULL,NULL,mon,1,1,1,100
+retired,basic.6y,65+,aug,NULL,NULL,tue,2,1,1,100
+blue-collar,basic.4y,25 - 34,aug,NULL,NULL,tue,2,1,1,100
+unknown,university.degree,50 - 64,aug,NULL,NULL,wed,3,1,1,100
+technician,unknown,25 - 34,aug,NULL,NULL,thu,4,1,1,100
+management,high.school,50 - 64,aug,NULL,NULL,fri,5,1,1,100
+housemaid,basic.4y,65+,aug,NULL,NULL,fri,5,1,1,100
+student,unknown,<25,aug,NULL,NULL,fri,5,2,2,100
+entrepreneur,basic.9y,50 - 64,aug,NULL,NULL,fri,5,1,1,100
+unknown,unknown,65+,aug,NULL,NULL,fri,5,1,1,100
+student,university.degree,25 - 34,aug,NULL,NULL,mon,1,2,2,100
+admin.,high.school,25 - 34,sep,NULL,NULL,tue,2,2,2,100
+retired,basic.9y,65+,sep,NULL,NULL,tue,2,1,1,100
+unknown,unknown,35 - 49,sep,NULL,NULL,thu,4,1,1,100
+blue-collar,basic.9y,35 - 49,sep,NULL,NULL,fri,5,1,1,100
+student,unknown,<25,sep,NULL,NULL,fri,5,1,1,100
+student,high.school,25 - 34,sep,NULL,NULL,fri,5,1,1,100
+admin.,unknown,50 - 64,sep,NULL,NULL,mon,1,2,2,100
+technician,professional.course,35 - 49,sep,NULL,NULL,tue,2,2,2,100
+management,university.degree,65+,sep,NULL,NULL,tue,2,1,1,100
+self-employed,high.school,35 - 49,sep,NULL,NULL,tue,2,2,2,100
+admin.,university.degree,25 - 34,mar,NULL,NULL,tue,2,20,18,90
+technician,professional.course,25 - 34,oct,NULL,NULL,wed,3,6,5,83.33
+technician,professional.course,35 - 49,mar,NULL,NULL,fri,5,6,5,83.33
+technician,professional.course,50 - 64,apr,NULL,NULL,thu,4,6,5,83.33
+housemaid,basic.4y,65+,apr,NULL,NULL,tue,2,6,5,83.33
+retired,basic.4y,65+,jul,NULL,NULL,mon,1,6,5,83.33
+technician,university.degree,25 - 34,sep,NULL,NULL,thu,4,6,5,83.33
+technician,university.degree,35 - 49,oct,NULL,NULL,fri,5,5,4,80
+admin.,university.degree,35 - 49,dec,NULL,NULL,thu,4,5,4,80
+student,high.school,<25,jun,NULL,NULL,mon,1,5,4,80
+unemployed,professional.course,25 - 34,aug,NULL,NULL,fri,5,5,4,80
+technician,professional.course,25 - 34,sep,NULL,NULL,wed,3,5,4,80
+technician,basic.4y,35 - 49,nov,NULL,NULL,tue,2,4,3,75
+services,high.school,25 - 34,oct,NULL,NULL,thu,4,4,3,75
+technician,professional.course,25 - 34,mar,NULL,NULL,fri,5,8,6,75
+blue-collar,high.school,25 - 34,mar,NULL,NULL,tue,2,4,3,75
+retired,basic.4y,65+,mar,NULL,NULL,thu,4,4,3,75
+technician,university.degree,50 - 64,apr,NULL,NULL,thu,4,4,3,75
+student,unknown,<25,may,NULL,NULL,mon,1,4,3,75
+unemployed,university.degree,25 - 34,jun,NULL,NULL,tue,2,4,3,75
+student,unknown,25 - 34,aug,NULL,NULL,thu,4,4,3,75
+admin.,professional.course,50 - 64,sep,NULL,NULL,wed,3,4,3,75
+self-employed,university.degree,25 - 34,sep,NULL,NULL,tue,2,4,3,75
+retired,high.school,50 - 64,sep,NULL,NULL,wed,3,4,3,75
+management,university.degree,25 - 34,oct,NULL,NULL,tue,2,4,3,75
+technician,professional.course,25 - 34,oct,NULL,NULL,fri,5,4,3,75
+unemployed,university.degree,35 - 49,oct,NULL,NULL,thu,4,4,3,75
+technician,university.degree,25 - 34,oct,NULL,NULL,tue,2,4,3,75
+student,high.school,<25,nov,NULL,NULL,wed,3,4,3,75
+technician,university.degree,25 - 34,dec,NULL,NULL,tue,2,4,3,75
+retired,professional.course,65+,mar,NULL,NULL,tue,2,4,3,75
+technician,university.degree,25 - 34,mar,NULL,NULL,thu,4,4,3,75
+blue-collar,basic.9y,35 - 49,mar,NULL,NULL,mon,1,4,3,75
+retired,basic.4y,65+,jul,NULL,NULL,tue,2,4,3,75
+technician,university.degree,25 - 34,sep,NULL,NULL,fri,5,8,6,75
+unemployed,basic.4y,50 - 64,jun,NULL,NULL,mon,1,4,3,75
+services,unknown,25 - 34,jul,NULL,NULL,tue,2,4,3,75
+retired,basic.4y,65+,apr,NULL,NULL,wed,3,11,8,72.73
+retired,unknown,65+,sep,NULL,NULL,tue,2,7,5,71.43
+unknown,unknown,65+,sep,NULL,NULL,wed,3,3,2,66.67
+admin.,high.school,35 - 49,sep,NULL,NULL,wed,3,3,2,66.67
+admin.,university.degree,50 - 64,sep,NULL,NULL,thu,4,3,2,66.67
+admin.,high.school,25 - 34,sep,NULL,NULL,thu,4,6,4,66.67
+admin.,basic.4y,65+,sep,NULL,NULL,tue,2,3,2,66.67
+management,university.degree,50 - 64,sep,NULL,NULL,tue,2,3,2,66.67
+admin.,professional.course,25 - 34,oct,NULL,NULL,tue,2,3,2,66.67
+student,unknown,<25,oct,NULL,NULL,tue,2,3,2,66.67
+admin.,high.school,25 - 34,oct,NULL,NULL,wed,3,3,2,66.67
+blue-collar,professional.course,35 - 49,oct,NULL,NULL,wed,3,3,2,66.67
+technician,professional.course,25 - 34,oct,NULL,NULL,thu,4,3,2,66.67
+unemployed,basic.9y,50 - 64,oct,NULL,NULL,wed,3,3,2,66.67
+technician,basic.4y,50 - 64,oct,NULL,NULL,thu,4,3,2,66.67
+services,high.school,25 - 34,oct,NULL,NULL,tue,2,3,2,66.67
+admin.,high.school,25 - 34,oct,NULL,NULL,thu,4,3,2,66.67
+retired,basic.4y,65+,nov,NULL,NULL,tue,2,9,6,66.67
+retired,basic.4y,50 - 64,nov,NULL,NULL,wed,3,3,2,66.67
+retired,professional.course,65+,nov,NULL,NULL,fri,5,3,2,66.67
+admin.,unknown,50 - 64,dec,NULL,NULL,wed,3,3,2,66.67
+admin.,high.school,35 - 49,dec,NULL,NULL,mon,1,3,2,66.67
+student,basic.9y,<25,dec,NULL,NULL,tue,2,3,2,66.67
+student,high.school,<25,sep,NULL,NULL,wed,3,3,2,66.67
+management,university.degree,35 - 49,sep,NULL,NULL,wed,3,6,4,66.67
+retired,high.school,65+,oct,NULL,NULL,mon,1,3,2,66.67
+services,high.school,50 - 64,oct,NULL,NULL,wed,3,3,2,66.67
+unemployed,basic.9y,50 - 64,may,NULL,NULL,mon,1,3,2,66.67
+unknown,university.degree,25 - 34,jun,NULL,NULL,wed,3,3,2,66.67
+blue-collar,high.school,50 - 64,jun,NULL,NULL,mon,1,3,2,66.67
+unknown,unknown,35 - 49,jul,NULL,NULL,wed,3,3,2,66.67
+technician,professional.course,<25,jul,NULL,NULL,fri,5,3,2,66.67
+technician,university.degree,25 - 34,oct,NULL,NULL,thu,4,3,2,66.67
+management,high.school,50 - 64,aug,NULL,NULL,tue,2,3,2,66.67
+services,professional.course,25 - 34,aug,NULL,NULL,tue,2,3,2,66.67
+housemaid,professional.course,35 - 49,jul,NULL,NULL,wed,3,3,2,66.67
+unemployed,high.school,35 - 49,aug,NULL,NULL,mon,1,3,2,66.67
+student,professional.course,25 - 34,aug,NULL,NULL,mon,1,3,2,66.67
+technician,basic.9y,50 - 64,nov,NULL,NULL,tue,2,3,2,66.67
+services,basic.9y,35 - 49,aug,NULL,NULL,fri,5,3,2,66.67
+admin.,unknown,25 - 34,nov,NULL,NULL,thu,4,3,2,66.67
+technician,professional.course,35 - 49,oct,NULL,NULL,mon,1,3,2,66.67
+admin.,high.school,35 - 49,oct,NULL,NULL,tue,2,3,2,66.67
+technician,professional.course,35 - 49,oct,NULL,NULL,thu,4,6,4,66.67
+admin.,university.degree,35 - 49,mar,NULL,NULL,tue,2,3,2,66.67
+admin.,university.degree,35 - 49,mar,NULL,NULL,fri,5,6,4,66.67
+retired,professional.course,50 - 64,apr,NULL,NULL,wed,3,3,2,66.67
+retired,basic.4y,50 - 64,apr,NULL,NULL,tue,2,3,2,66.67
+self-employed,university.degree,35 - 49,apr,NULL,NULL,tue,2,3,2,66.67
+student,high.school,25 - 34,apr,NULL,NULL,wed,3,6,4,66.67
+retired,unknown,50 - 64,apr,NULL,NULL,wed,3,3,2,66.67
+unemployed,university.degree,25 - 34,apr,NULL,NULL,tue,2,6,4,66.67
+retired,university.degree,50 - 64,apr,NULL,NULL,tue,2,6,4,66.67
+housemaid,basic.4y,50 - 64,apr,NULL,NULL,wed,3,3,2,66.67
+admin.,high.school,25 - 34,apr,NULL,NULL,wed,3,9,6,66.67
+admin.,basic.9y,50 - 64,apr,NULL,NULL,thu,4,3,2,66.67
+student,unknown,<25,apr,NULL,NULL,mon,1,6,4,66.67
+admin.,professional.course,<25,apr,NULL,NULL,mon,1,3,2,66.67
+admin.,university.degree,50 - 64,apr,NULL,NULL,tue,2,3,2,66.67
+admin.,university.degree,<25,apr,NULL,NULL,wed,3,6,4,66.67
+retired,professional.course,50 - 64,apr,NULL,NULL,thu,4,3,2,66.67
+retired,university.degree,65+,may,NULL,NULL,wed,3,3,2,66.67
+unknown,university.degree,<25,jun,NULL,NULL,tue,2,6,4,66.67
+entrepreneur,high.school,65+,jun,NULL,NULL,wed,3,3,2,66.67
+unemployed,basic.6y,50 - 64,jun,NULL,NULL,thu,4,3,2,66.67
+retired,basic.4y,65+,jun,NULL,NULL,mon,1,3,2,66.67
+unemployed,unknown,35 - 49,aug,NULL,NULL,thu,4,3,2,66.67
+retired,professional.course,65+,aug,NULL,NULL,tue,2,3,2,66.67
+retired,university.degree,65+,aug,NULL,NULL,wed,3,3,2,66.67
+retired,basic.4y,65+,aug,NULL,NULL,tue,2,6,4,66.67
+entrepreneur,basic.6y,35 - 49,sep,NULL,NULL,tue,2,3,2,66.67
+technician,professional.course,50 - 64,sep,NULL,NULL,fri,5,3,2,66.67
+housemaid,basic.4y,35 - 49,sep,NULL,NULL,mon,1,3,2,66.67
+admin.,university.degree,25 - 34,sep,NULL,NULL,wed,3,11,7,63.64
+unemployed,high.school,35 - 49,sep,NULL,NULL,wed,3,8,5,62.5
+retired,basic.4y,65+,oct,NULL,NULL,fri,5,8,5,62.5
+student,basic.9y,25 - 34,aug,NULL,NULL,wed,3,8,5,62.5
+retired,basic.4y,65+,sep,NULL,NULL,tue,2,8,5,62.5
+retired,basic.4y,65+,mar,NULL,NULL,wed,3,13,8,61.54
+technician,professional.course,25 - 34,oct,NULL,NULL,mon,1,5,3,60
+retired,university.degree,50 - 64,nov,NULL,NULL,thu,4,5,3,60
+student,professional.course,25 - 34,nov,NULL,NULL,thu,4,5,3,60
+blue-collar,high.school,25 - 34,nov,NULL,NULL,mon,1,5,3,60
+retired,professional.course,50 - 64,aug,NULL,NULL,fri,5,5,3,60
+technician,university.degree,35 - 49,mar,NULL,NULL,tue,2,5,3,60
+admin.,university.degree,50 - 64,apr,NULL,NULL,thu,4,10,6,60
+unemployed,university.degree,25 - 34,apr,NULL,NULL,wed,3,5,3,60
+services,unknown,35 - 49,apr,NULL,NULL,fri,5,5,3,60
+services,unknown,25 - 34,jun,NULL,NULL,tue,2,5,3,60
+retired,basic.4y,65+,aug,NULL,NULL,fri,5,10,6,60
+admin.,university.degree,25 - 34,sep,NULL,NULL,tue,2,10,6,60
+admin.,university.degree,35 - 49,sep,NULL,NULL,thu,4,5,3,60
+technician,professional.course,25 - 34,sep,NULL,NULL,tue,2,5,3,60
+retired,basic.4y,50 - 64,oct,NULL,NULL,thu,4,5,3,60
+housemaid,basic.4y,50 - 64,dec,NULL,NULL,thu,4,5,3,60
+technician,unknown,25 - 34,nov,NULL,NULL,tue,2,5,3,60
+unemployed,high.school,25 - 34,may,NULL,NULL,wed,3,5,3,60
+student,university.degree,25 - 34,jun,NULL,NULL,thu,4,5,3,60
+blue-collar,basic.6y,50 - 64,jun,NULL,NULL,thu,4,5,3,60
+retired,professional.course,50 - 64,aug,NULL,NULL,tue,2,7,4,57.14
+admin.,university.degree,35 - 49,mar,NULL,NULL,mon,1,7,4,57.14
+student,high.school,<25,jun,NULL,NULL,thu,4,7,4,57.14
+admin.,university.degree,25 - 34,oct,NULL,NULL,tue,2,11,6,54.55
+admin.,high.school,35 - 49,oct,NULL,NULL,fri,5,11,6,54.55
+retired,basic.4y,65+,oct,NULL,NULL,wed,3,11,6,54.55
+self-employed,university.degree,25 - 34,apr,NULL,NULL,thu,4,17,9,52.94
+admin.,university.degree,35 - 49,oct,NULL,NULL,mon,1,8,4,50
+admin.,high.school,50 - 64,oct,NULL,NULL,thu,4,4,2,50
+services,unknown,35 - 49,aug,NULL,NULL,tue,2,2,1,50
+retired,basic.9y,50 - 64,aug,NULL,NULL,tue,2,4,2,50
+entrepreneur,high.school,50 - 64,jul,NULL,NULL,tue,2,2,1,50
+self-employed,professional.course,25 - 34,nov,NULL,NULL,wed,3,2,1,50
+management,unknown,50 - 64,nov,NULL,NULL,thu,4,2,1,50
+student,university.degree,25 - 34,nov,NULL,NULL,mon,1,2,1,50
+self-employed,basic.9y,35 - 49,aug,NULL,NULL,thu,4,4,2,50
+unemployed,professional.course,25 - 34,nov,NULL,NULL,tue,2,2,1,50
+housemaid,basic.6y,25 - 34,aug,NULL,NULL,thu,4,2,1,50
+services,basic.6y,35 - 49,aug,NULL,NULL,mon,1,2,1,50
+admin.,professional.course,50 - 64,nov,NULL,NULL,tue,2,4,2,50
+services,basic.4y,35 - 49,aug,NULL,NULL,mon,1,2,1,50
+management,high.school,50 - 64,aug,NULL,NULL,mon,1,2,1,50
+unknown,basic.4y,50 - 64,aug,NULL,NULL,tue,2,2,1,50
+self-employed,professional.course,25 - 34,nov,NULL,NULL,tue,2,2,1,50
+blue-collar,unknown,35 - 49,aug,NULL,NULL,wed,3,2,1,50
+unemployed,professional.course,35 - 49,aug,NULL,NULL,wed,3,2,1,50
+management,professional.course,25 - 34,nov,NULL,NULL,tue,2,2,1,50
+housemaid,unknown,50 - 64,aug,NULL,NULL,fri,5,4,2,50
+housemaid,professional.course,50 - 64,nov,NULL,NULL,tue,2,2,1,50
+management,high.school,25 - 34,nov,NULL,NULL,thu,4,2,1,50
+retired,unknown,50 - 64,aug,NULL,NULL,mon,1,2,1,50
+retired,basic.4y,65+,may,NULL,NULL,fri,5,4,2,50
+unknown,unknown,50 - 64,aug,NULL,NULL,wed,3,2,1,50
+retired,high.school,50 - 64,nov,NULL,NULL,thu,4,4,2,50
+entrepreneur,professional.course,50 - 64,nov,NULL,NULL,tue,2,2,1,50
+self-employed,professional.course,35 - 49,nov,NULL,NULL,mon,1,2,1,50
+technician,high.school,50 - 64,aug,NULL,NULL,fri,5,2,1,50
+technician,professional.course,35 - 49,oct,NULL,NULL,fri,5,2,1,50
+management,university.degree,35 - 49,oct,NULL,NULL,mon,1,8,4,50
+admin.,high.school,35 - 49,oct,NULL,NULL,mon,1,2,1,50
+technician,university.degree,35 - 49,oct,NULL,NULL,mon,1,2,1,50
+self-employed,basic.9y,25 - 34,aug,NULL,NULL,fri,5,2,1,50
+entrepreneur,university.degree,35 - 49,aug,NULL,NULL,fri,5,4,2,50
+blue-collar,high.school,25 - 34,aug,NULL,NULL,fri,5,4,2,50
+technician,university.degree,25 - 34,oct,NULL,NULL,wed,3,6,3,50
+housemaid,university.degree,35 - 49,aug,NULL,NULL,mon,1,2,1,50
+management,basic.4y,50 - 64,nov,NULL,NULL,tue,2,2,1,50
+admin.,university.degree,35 - 49,oct,NULL,NULL,wed,3,18,9,50
+services,basic.9y,35 - 49,aug,NULL,NULL,mon,1,2,1,50
+retired,university.degree,50 - 64,oct,NULL,NULL,fri,5,2,1,50
+housemaid,university.degree,50 - 64,nov,NULL,NULL,thu,4,2,1,50
+services,basic.6y,35 - 49,nov,NULL,NULL,fri,5,2,1,50
+unemployed,university.degree,25 - 34,nov,NULL,NULL,fri,5,2,1,50
+housemaid,high.school,35 - 49,nov,NULL,NULL,fri,5,2,1,50
+retired,basic.4y,50 - 64,nov,NULL,NULL,fri,5,4,2,50
+student,university.degree,25 - 34,nov,NULL,NULL,fri,5,2,1,50
+admin.,basic.6y,35 - 49,mar,NULL,NULL,mon,1,2,1,50
+services,unknown,<25,mar,NULL,NULL,tue,2,2,1,50
+student,high.school,<25,mar,NULL,NULL,tue,2,2,1,50
+blue-collar,basic.4y,35 - 49,mar,NULL,NULL,tue,2,2,1,50
+student,basic.9y,<25,mar,NULL,NULL,fri,5,2,1,50
+unemployed,university.degree,35 - 49,mar,NULL,NULL,fri,5,2,1,50
+technician,professional.course,25 - 34,mar,NULL,NULL,tue,2,12,6,50
+blue-collar,high.school,25 - 34,mar,NULL,NULL,wed,3,4,2,50
+management,university.degree,50 - 64,mar,NULL,NULL,wed,3,2,1,50
+housemaid,basic.4y,65+,mar,NULL,NULL,thu,4,2,1,50
+housemaid,high.school,25 - 34,mar,NULL,NULL,fri,5,2,1,50
+retired,unknown,65+,mar,NULL,NULL,fri,5,2,1,50
+blue-collar,basic.4y,50 - 64,mar,NULL,NULL,tue,2,2,1,50
+housemaid,unknown,50 - 64,apr,NULL,NULL,fri,5,2,1,50
+admin.,basic.6y,35 - 49,apr,NULL,NULL,fri,5,2,1,50
+housemaid,basic.4y,50 - 64,apr,NULL,NULL,mon,1,4,2,50
+management,university.degree,50 - 64,apr,NULL,NULL,tue,2,4,2,50
+management,university.degree,35 - 49,apr,NULL,NULL,tue,2,2,1,50
+blue-collar,basic.9y,25 - 34,apr,NULL,NULL,tue,2,2,1,50
+retired,university.degree,65+,apr,NULL,NULL,tue,2,2,1,50
+retired,university.degree,50 - 64,apr,NULL,NULL,wed,3,6,3,50
+technician,professional.course,50 - 64,apr,NULL,NULL,wed,3,4,2,50
+admin.,high.school,50 - 64,apr,NULL,NULL,thu,4,6,3,50
+retired,university.degree,65+,apr,NULL,NULL,thu,4,4,2,50
+services,high.school,<25,apr,NULL,NULL,tue,2,6,3,50
+admin.,high.school,50 - 64,apr,NULL,NULL,tue,2,4,2,50
+blue-collar,university.degree,25 - 34,apr,NULL,NULL,tue,2,2,1,50
+technician,professional.course,50 - 64,apr,NULL,NULL,tue,2,2,1,50
+retired,professional.course,65+,apr,NULL,NULL,wed,3,2,1,50
+student,basic.4y,<25,apr,NULL,NULL,wed,3,2,1,50
+management,unknown,50 - 64,apr,NULL,NULL,wed,3,2,1,50
+entrepreneur,illiterate,50 - 64,apr,NULL,NULL,thu,4,2,1,50
+blue-collar,basic.6y,50 - 64,apr,NULL,NULL,thu,4,2,1,50
+self-employed,university.degree,50 - 64,apr,NULL,NULL,thu,4,2,1,50
+admin.,university.degree,<25,apr,NULL,NULL,thu,4,4,2,50
+retired,basic.4y,50 - 64,apr,NULL,NULL,fri,5,4,2,50
+blue-collar,high.school,25 - 34,apr,NULL,NULL,fri,5,2,1,50
+unemployed,high.school,35 - 49,apr,NULL,NULL,fri,5,2,1,50
+technician,unknown,35 - 49,apr,NULL,NULL,fri,5,2,1,50
+student,high.school,<25,apr,NULL,NULL,fri,5,2,1,50
+student,high.school,25 - 34,apr,NULL,NULL,fri,5,2,1,50
+housemaid,basic.4y,35 - 49,apr,NULL,NULL,mon,1,2,1,50
+retired,high.school,65+,apr,NULL,NULL,mon,1,2,1,50
+retired,basic.4y,65+,apr,NULL,NULL,mon,1,14,7,50
+self-employed,university.degree,<25,apr,NULL,NULL,mon,1,2,1,50
+retired,professional.course,65+,apr,NULL,NULL,fri,5,2,1,50
+management,university.degree,25 - 34,apr,NULL,NULL,thu,4,2,1,50
+admin.,professional.course,50 - 64,apr,NULL,NULL,thu,4,4,2,50
+retired,high.school,50 - 64,apr,NULL,NULL,thu,4,4,2,50
+entrepreneur,university.degree,25 - 34,apr,NULL,NULL,thu,4,2,1,50
+unemployed,basic.9y,35 - 49,apr,NULL,NULL,thu,4,2,1,50
+management,university.degree,65+,may,NULL,NULL,mon,1,2,1,50
+blue-collar,university.degree,25 - 34,may,NULL,NULL,tue,2,2,1,50
+technician,university.degree,<25,may,NULL,NULL,fri,5,2,1,50
+unemployed,university.degree,25 - 34,may,NULL,NULL,fri,5,2,1,50
+blue-collar,high.school,<25,may,NULL,NULL,fri,5,2,1,50
+unemployed,basic.4y,25 - 34,may,NULL,NULL,mon,1,2,1,50
+retired,unknown,65+,may,NULL,NULL,fri,5,2,1,50
+retired,basic.4y,65+,may,NULL,NULL,wed,3,2,1,50
+admin.,basic.4y,65+,jun,NULL,NULL,tue,2,2,1,50
+technician,university.degree,<25,jun,NULL,NULL,fri,5,2,1,50
+student,unknown,25 - 34,jul,NULL,NULL,tue,2,2,1,50
+student,university.degree,25 - 34,jul,NULL,NULL,tue,2,2,1,50
+student,basic.9y,<25,aug,NULL,NULL,tue,2,2,1,50
+student,unknown,<25,aug,NULL,NULL,wed,3,4,2,50
+retired,unknown,50 - 64,aug,NULL,NULL,wed,3,2,1,50
+housemaid,high.school,35 - 49,aug,NULL,NULL,fri,5,2,1,50
+retired,university.degree,65+,aug,NULL,NULL,fri,5,2,1,50
+technician,basic.9y,25 - 34,aug,NULL,NULL,mon,1,4,2,50
+retired,unknown,65+,aug,NULL,NULL,wed,3,4,2,50
+retired,basic.9y,65+,aug,NULL,NULL,wed,3,2,1,50
+retired,professional.course,65+,aug,NULL,NULL,thu,4,2,1,50
+student,professional.course,25 - 34,aug,NULL,NULL,fri,5,2,1,50
+admin.,university.degree,<25,aug,NULL,NULL,thu,4,2,1,50
+retired,illiterate,35 - 49,aug,NULL,NULL,wed,3,2,1,50
+student,university.degree,25 - 34,aug,NULL,NULL,fri,5,2,1,50
+admin.,university.degree,35 - 49,sep,NULL,NULL,wed,3,12,6,50
+student,unknown,25 - 34,sep,NULL,NULL,thu,4,2,1,50
+retired,basic.4y,65+,sep,NULL,NULL,thu,4,6,3,50
+services,high.school,35 - 49,sep,NULL,NULL,fri,5,2,1,50
+management,university.degree,50 - 64,sep,NULL,NULL,fri,5,4,2,50
+retired,unknown,65+,sep,NULL,NULL,fri,5,2,1,50
+admin.,university.degree,25 - 34,sep,NULL,NULL,fri,5,8,4,50
+management,unknown,65+,sep,NULL,NULL,fri,5,2,1,50
+retired,basic.4y,65+,sep,NULL,NULL,fri,5,4,2,50
+retired,university.degree,50 - 64,sep,NULL,NULL,mon,1,2,1,50
+technician,professional.course,50 - 64,sep,NULL,NULL,mon,1,4,2,50
+entrepreneur,basic.9y,50 - 64,may,NULL,NULL,mon,1,4,2,50
+unemployed,basic.4y,25 - 34,jun,NULL,NULL,tue,2,2,1,50
+entrepreneur,basic.9y,25 - 34,may,NULL,NULL,mon,1,2,1,50
+housemaid,basic.6y,25 - 34,may,NULL,NULL,mon,1,2,1,50
+unknown,university.degree,25 - 34,may,NULL,NULL,fri,5,2,1,50
+student,high.school,35 - 49,may,NULL,NULL,fri,5,2,1,50
+housemaid,unknown,50 - 64,may,NULL,NULL,wed,3,2,1,50
+admin.,basic.4y,50 - 64,may,NULL,NULL,wed,3,4,2,50
+unemployed,professional.course,35 - 49,may,NULL,NULL,wed,3,6,3,50
+student,university.degree,35 - 49,may,NULL,NULL,wed,3,2,1,50
+housemaid,basic.4y,50 - 64,jun,NULL,NULL,tue,2,6,3,50
+technician,basic.6y,35 - 49,may,NULL,NULL,fri,5,2,1,50
+blue-collar,basic.6y,<25,may,NULL,NULL,fri,5,2,1,50
+student,unknown,25 - 34,may,NULL,NULL,wed,3,2,1,50
+admin.,high.school,<25,jun,NULL,NULL,thu,4,2,1,50
+entrepreneur,basic.6y,35 - 49,jun,NULL,NULL,thu,4,2,1,50
+self-employed,basic.4y,50 - 64,jun,NULL,NULL,fri,5,2,1,50
+technician,high.school,25 - 34,jun,NULL,NULL,fri,5,8,4,50
+student,high.school,25 - 34,jun,NULL,NULL,fri,5,2,1,50
+self-employed,university.degree,50 - 64,jun,NULL,NULL,mon,1,2,1,50
+student,high.school,25 - 34,jun,NULL,NULL,mon,1,6,3,50
+entrepreneur,university.degree,25 - 34,jun,NULL,NULL,mon,1,2,1,50
+admin.,professional.course,25 - 34,jun,NULL,NULL,wed,3,2,1,50
+self-employed,professional.course,35 - 49,jun,NULL,NULL,wed,3,2,1,50
+entrepreneur,basic.6y,35 - 49,jun,NULL,NULL,mon,1,2,1,50
+entrepreneur,professional.course,25 - 34,jun,NULL,NULL,tue,2,2,1,50
+unemployed,basic.4y,25 - 34,jun,NULL,NULL,wed,3,2,1,50
+blue-collar,basic.4y,<25,jun,NULL,NULL,wed,3,2,1,50
+technician,university.degree,50 - 64,jun,NULL,NULL,wed,3,2,1,50
+admin.,unknown,25 - 34,jun,NULL,NULL,fri,5,2,1,50
+self-employed,professional.course,50 - 64,jul,NULL,NULL,tue,2,2,1,50
+admin.,basic.9y,50 - 64,jul,NULL,NULL,thu,4,2,1,50
+housemaid,basic.6y,50 - 64,jul,NULL,NULL,thu,4,2,1,50
+management,professional.course,50 - 64,jul,NULL,NULL,mon,1,2,1,50
+management,high.school,25 - 34,jul,NULL,NULL,mon,1,2,1,50
+admin.,university.degree,<25,jul,NULL,NULL,mon,1,2,1,50
+entrepreneur,basic.6y,35 - 49,jul,NULL,NULL,mon,1,2,1,50
+services,basic.4y,50 - 64,jul,NULL,NULL,tue,2,2,1,50
+management,basic.4y,50 - 64,jul,NULL,NULL,thu,4,2,1,50
+retired,basic.4y,35 - 49,jul,NULL,NULL,fri,5,2,1,50
+student,university.degree,25 - 34,jul,NULL,NULL,fri,5,4,2,50
+blue-collar,high.school,50 - 64,jul,NULL,NULL,fri,5,4,2,50
+self-employed,professional.course,35 - 49,jul,NULL,NULL,fri,5,2,1,50
+blue-collar,professional.course,50 - 64,jul,NULL,NULL,mon,1,2,1,50
+retired,high.school,35 - 49,jul,NULL,NULL,wed,3,2,1,50
+technician,basic.9y,25 - 34,jul,NULL,NULL,wed,3,6,3,50
+services,basic.4y,25 - 34,jul,NULL,NULL,mon,1,2,1,50
+self-employed,professional.course,25 - 34,jul,NULL,NULL,wed,3,2,1,50
+self-employed,university.degree,50 - 64,jul,NULL,NULL,wed,3,2,1,50
+unemployed,basic.6y,35 - 49,jul,NULL,NULL,thu,4,2,1,50
+technician,high.school,50 - 64,jul,NULL,NULL,fri,5,2,1,50
+student,unknown,35 - 49,jul,NULL,NULL,fri,5,2,1,50
+retired,basic.4y,50 - 64,sep,NULL,NULL,wed,3,2,1,50
+housemaid,basic.4y,50 - 64,sep,NULL,NULL,wed,3,2,1,50
+admin.,high.school,50 - 64,sep,NULL,NULL,thu,4,2,1,50
+unemployed,professional.course,35 - 49,sep,NULL,NULL,fri,5,2,1,50
+admin.,high.school,35 - 49,sep,NULL,NULL,mon,1,2,1,50
+retired,professional.course,50 - 64,sep,NULL,NULL,wed,3,2,1,50
+admin.,high.school,35 - 49,sep,NULL,NULL,thu,4,4,2,50
+unemployed,professional.course,50 - 64,sep,NULL,NULL,fri,5,2,1,50
+management,university.degree,50 - 64,oct,NULL,NULL,thu,4,4,2,50
+retired,basic.9y,65+,oct,NULL,NULL,thu,4,2,1,50
+retired,high.school,65+,oct,NULL,NULL,tue,2,2,1,50
+housemaid,university.degree,35 - 49,oct,NULL,NULL,tue,2,2,1,50
+unknown,basic.4y,50 - 64,oct,NULL,NULL,tue,2,2,1,50
+retired,high.school,50 - 64,oct,NULL,NULL,wed,3,6,3,50
+admin.,unknown,50 - 64,oct,NULL,NULL,wed,3,2,1,50
+technician,university.degree,50 - 64,oct,NULL,NULL,mon,1,2,1,50
+unemployed,high.school,25 - 34,oct,NULL,NULL,tue,2,2,1,50
+management,university.degree,25 - 34,oct,NULL,NULL,fri,5,2,1,50
+student,high.school,<25,oct,NULL,NULL,mon,1,4,2,50
+admin.,university.degree,50 - 64,oct,NULL,NULL,wed,3,2,1,50
+student,unknown,<25,oct,NULL,NULL,fri,5,2,1,50
+housemaid,basic.4y,65+,oct,NULL,NULL,tue,2,2,1,50
+student,high.school,<25,oct,NULL,NULL,thu,4,2,1,50
+retired,high.school,65+,oct,NULL,NULL,thu,4,2,1,50
+entrepreneur,university.degree,25 - 34,oct,NULL,NULL,thu,4,2,1,50
+retired,high.school,50 - 64,oct,NULL,NULL,thu,4,2,1,50
+technician,university.degree,25 - 34,oct,NULL,NULL,fri,5,2,1,50
+student,professional.course,<25,nov,NULL,NULL,mon,1,2,1,50
+retired,basic.4y,65+,nov,NULL,NULL,wed,3,2,1,50
+retired,basic.4y,65+,nov,NULL,NULL,thu,4,4,2,50
+unemployed,basic.4y,50 - 64,nov,NULL,NULL,thu,4,2,1,50
+student,unknown,<25,nov,NULL,NULL,mon,1,2,1,50
+admin.,unknown,25 - 34,nov,NULL,NULL,mon,1,2,1,50
+student,unknown,<25,nov,NULL,NULL,wed,3,2,1,50
+retired,high.school,65+,dec,NULL,NULL,thu,4,2,1,50
+admin.,high.school,50 - 64,dec,NULL,NULL,fri,5,2,1,50
+retired,university.degree,50 - 64,dec,NULL,NULL,fri,5,2,1,50
+student,university.degree,<25,dec,NULL,NULL,fri,5,2,1,50
+retired,basic.4y,65+,dec,NULL,NULL,fri,5,2,1,50
+housemaid,university.degree,35 - 49,dec,NULL,NULL,mon,1,2,1,50
+retired,basic.4y,65+,dec,NULL,NULL,mon,1,2,1,50
+student,unknown,25 - 34,dec,NULL,NULL,wed,3,2,1,50
+technician,professional.course,50 - 64,dec,NULL,NULL,mon,1,2,1,50
+admin.,university.degree,35 - 49,dec,NULL,NULL,tue,2,2,1,50
+retired,basic.4y,65+,dec,NULL,NULL,wed,3,2,1,50
+retired,university.degree,65+,dec,NULL,NULL,thu,4,4,2,50
+student,high.school,<25,dec,NULL,NULL,thu,4,2,1,50
+admin.,university.degree,25 - 34,dec,NULL,NULL,tue,2,4,2,50
+retired,basic.4y,65+,mar,NULL,NULL,tue,2,4,2,50
+admin.,high.school,35 - 49,mar,NULL,NULL,wed,3,2,1,50
+admin.,professional.course,25 - 34,mar,NULL,NULL,thu,4,2,1,50
+blue-collar,basic.9y,25 - 34,mar,NULL,NULL,thu,4,2,1,50
+retired,professional.course,65+,mar,NULL,NULL,fri,5,2,1,50
+technician,high.school,35 - 49,mar,NULL,NULL,fri,5,2,1,50
+admin.,high.school,25 - 34,mar,NULL,NULL,mon,1,2,1,50
+retired,unknown,65+,mar,NULL,NULL,mon,1,2,1,50
+retired,basic.4y,65+,mar,NULL,NULL,fri,5,2,1,50
+technician,unknown,50 - 64,mar,NULL,NULL,mon,1,4,2,50
+retired,high.school,65+,mar,NULL,NULL,tue,2,2,1,50
+admin.,university.degree,50 - 64,mar,NULL,NULL,wed,3,4,2,50
+blue-collar,unknown,25 - 34,mar,NULL,NULL,fri,5,2,1,50
+student,unknown,<25,may,NULL,NULL,wed,3,2,1,50
+retired,professional.course,65+,may,NULL,NULL,thu,4,2,1,50
+retired,professional.course,65+,jun,NULL,NULL,fri,5,2,1,50
+housemaid,basic.4y,65+,jul,NULL,NULL,tue,2,4,2,50
+student,professional.course,25 - 34,jul,NULL,NULL,wed,3,2,1,50
+retired,unknown,65+,jul,NULL,NULL,wed,3,2,1,50
+student,basic.9y,<25,jul,NULL,NULL,thu,4,2,1,50
+retired,basic.6y,65+,jul,NULL,NULL,wed,3,2,1,50
+retired,high.school,65+,jul,NULL,NULL,wed,3,2,1,50
+student,unknown,25 - 34,aug,NULL,NULL,mon,1,2,1,50
+student,university.degree,25 - 34,aug,NULL,NULL,tue,2,2,1,50
+unemployed,basic.9y,25 - 34,aug,NULL,NULL,tue,2,2,1,50
+student,university.degree,25 - 34,aug,NULL,NULL,wed,3,4,2,50
+admin.,university.degree,<25,aug,NULL,NULL,fri,5,2,1,50
+blue-collar,basic.9y,25 - 34,aug,NULL,NULL,tue,2,2,1,50
+admin.,professional.course,25 - 34,aug,NULL,NULL,mon,1,2,1,50
+management,university.degree,35 - 49,sep,NULL,NULL,thu,4,4,2,50
+services,university.degree,25 - 34,sep,NULL,NULL,thu,4,2,1,50
+admin.,basic.9y,50 - 64,sep,NULL,NULL,thu,4,2,1,50
+technician,university.degree,50 - 64,sep,NULL,NULL,thu,4,2,1,50
+admin.,high.school,25 - 34,sep,NULL,NULL,mon,1,6,3,50
+student,unknown,25 - 34,sep,NULL,NULL,wed,3,2,1,50
+services,high.school,25 - 34,sep,NULL,NULL,fri,5,2,1,50
+student,basic.9y,<25,sep,NULL,NULL,mon,1,2,1,50
+blue-collar,university.degree,25 - 34,sep,NULL,NULL,thu,4,2,1,50
+services,university.degree,50 - 64,oct,NULL,NULL,mon,1,2,1,50
+services,university.degree,25 - 34,oct,NULL,NULL,mon,1,2,1,50
+technician,high.school,35 - 49,oct,NULL,NULL,mon,1,2,1,50
+unemployed,high.school,25 - 34,oct,NULL,NULL,fri,5,2,1,50
+admin.,unknown,50 - 64,nov,NULL,NULL,tue,2,2,1,50
+admin.,university.degree,25 - 34,apr,NULL,NULL,tue,2,25,12,48
+admin.,university.degree,25 - 34,mar,NULL,NULL,mon,1,21,10,47.62
+admin.,university.degree,25 - 34,oct,NULL,NULL,mon,1,17,8,47.06
+admin.,university.degree,35 - 49,apr,NULL,NULL,thu,4,41,19,46.34
+admin.,university.degree,25 - 34,sep,NULL,NULL,thu,4,13,6,46.15
+technician,professional.course,35 - 49,mar,NULL,NULL,thu,4,11,5,45.45
+admin.,high.school,25 - 34,mar,NULL,NULL,fri,5,11,5,45.45
+technician,university.degree,25 - 34,apr,NULL,NULL,tue,2,9,4,44.44
+technician,professional.course,35 - 49,apr,NULL,NULL,tue,2,9,4,44.44
+student,high.school,<25,may,NULL,NULL,tue,2,9,4,44.44
+retired,basic.4y,65+,aug,NULL,NULL,mon,1,9,4,44.44
+services,high.school,<25,jul,NULL,NULL,thu,4,9,4,44.44
+technician,professional.course,35 - 49,apr,NULL,NULL,thu,4,34,15,44.12
+retired,basic.4y,65+,apr,NULL,NULL,tue,2,16,7,43.75
+technician,unknown,50 - 64,jul,NULL,NULL,mon,1,7,3,42.86
+self-employed,university.degree,25 - 34,mar,NULL,NULL,fri,5,7,3,42.86
+blue-collar,high.school,25 - 34,apr,NULL,NULL,thu,4,7,3,42.86
+student,high.school,25 - 34,apr,NULL,NULL,thu,4,7,3,42.86
+student,high.school,<25,aug,NULL,NULL,tue,2,7,3,42.86
+technician,professional.course,35 - 49,sep,NULL,NULL,thu,4,7,3,42.86
+unemployed,university.degree,35 - 49,jun,NULL,NULL,mon,1,7,3,42.86
+admin.,university.degree,25 - 34,apr,NULL,NULL,thu,4,62,26,41.94
+admin.,university.degree,25 - 34,oct,NULL,NULL,thu,4,17,7,41.18
+retired,professional.course,65+,oct,NULL,NULL,thu,4,5,2,40
+admin.,university.degree,35 - 49,mar,NULL,NULL,thu,4,5,2,40
+student,unknown,<25,jul,NULL,NULL,thu,4,5,2,40
+admin.,professional.course,35 - 49,nov,NULL,NULL,thu,4,5,2,40
+services,high.school,25 - 34,aug,NULL,NULL,wed,3,5,2,40
+services,high.school,50 - 64,aug,NULL,NULL,wed,3,5,2,40
+entrepreneur,university.degree,35 - 49,aug,NULL,NULL,thu,4,5,2,40
+retired,university.degree,50 - 64,nov,NULL,NULL,wed,3,5,2,40
+admin.,university.degree,50 - 64,mar,NULL,NULL,mon,1,5,2,40
+management,university.degree,25 - 34,mar,NULL,NULL,tue,2,10,4,40
+admin.,university.degree,50 - 64,mar,NULL,NULL,tue,2,5,2,40
+management,university.degree,35 - 49,mar,NULL,NULL,thu,4,5,2,40
+admin.,high.school,25 - 34,apr,NULL,NULL,tue,2,5,2,40
+management,university.degree,35 - 49,apr,NULL,NULL,wed,3,5,2,40
+technician,university.degree,35 - 49,apr,NULL,NULL,thu,4,10,4,40
+student,unknown,<25,apr,NULL,NULL,tue,2,5,2,40
+blue-collar,professional.course,25 - 34,apr,NULL,NULL,thu,4,5,2,40
+retired,basic.4y,65+,jul,NULL,NULL,fri,5,5,2,40
+retired,professional.course,65+,aug,NULL,NULL,mon,1,5,2,40
+services,high.school,25 - 34,aug,NULL,NULL,thu,4,5,2,40
+admin.,university.degree,25 - 34,sep,NULL,NULL,mon,1,10,4,40
+self-employed,professional.course,35 - 49,may,NULL,NULL,mon,1,5,2,40
+admin.,unknown,50 - 64,jun,NULL,NULL,tue,2,5,2,40
+student,high.school,25 - 34,may,NULL,NULL,fri,5,5,2,40
+technician,unknown,35 - 49,may,NULL,NULL,thu,4,5,2,40
+student,high.school,25 - 34,jun,NULL,NULL,wed,3,5,2,40
+student,university.degree,35 - 49,may,NULL,NULL,thu,4,5,2,40
+blue-collar,basic.4y,25 - 34,jun,NULL,NULL,thu,4,5,2,40
+retired,professional.course,50 - 64,jun,NULL,NULL,mon,1,5,2,40
+services,university.degree,25 - 34,jul,NULL,NULL,mon,1,5,2,40
+retired,university.degree,50 - 64,jul,NULL,NULL,mon,1,5,2,40
+admin.,professional.course,50 - 64,jul,NULL,NULL,tue,2,10,4,40
+blue-collar,professional.course,25 - 34,jul,NULL,NULL,wed,3,5,2,40
+student,high.school,25 - 34,jul,NULL,NULL,thu,4,5,2,40
+services,university.degree,35 - 49,jul,NULL,NULL,tue,2,5,2,40
+admin.,basic.9y,50 - 64,jul,NULL,NULL,wed,3,5,2,40
+technician,university.degree,25 - 34,mar,NULL,NULL,mon,1,13,5,38.46
+admin.,high.school,35 - 49,oct,NULL,NULL,wed,3,8,3,37.5
+student,basic.9y,25 - 34,mar,NULL,NULL,mon,1,8,3,37.5
+admin.,high.school,35 - 49,mar,NULL,NULL,tue,2,8,3,37.5
+student,high.school,<25,aug,NULL,NULL,thu,4,8,3,37.5
+admin.,university.degree,35 - 49,sep,NULL,NULL,mon,1,8,3,37.5
+technician,professional.course,25 - 34,sep,NULL,NULL,fri,5,8,3,37.5
+services,basic.9y,25 - 34,jun,NULL,NULL,mon,1,8,3,37.5
+unemployed,basic.9y,35 - 49,jun,NULL,NULL,tue,2,11,4,36.36
+admin.,high.school,35 - 49,apr,NULL,NULL,thu,4,33,12,36.36
+retired,basic.4y,65+,oct,NULL,NULL,thu,4,11,4,36.36
+retired,basic.4y,65+,oct,NULL,NULL,tue,2,11,4,36.36
+technician,university.degree,25 - 34,apr,NULL,NULL,thu,4,14,5,35.71
+admin.,university.degree,25 - 34,jun,NULL,NULL,tue,2,51,18,35.29
+services,university.degree,35 - 49,may,NULL,NULL,tue,2,3,1,33.33
+blue-collar,university.degree,35 - 49,may,NULL,NULL,fri,5,3,1,33.33
+self-employed,professional.course,25 - 34,may,NULL,NULL,wed,3,3,1,33.33
+housemaid,professional.course,35 - 49,may,NULL,NULL,tue,2,3,1,33.33
+unemployed,basic.9y,50 - 64,may,NULL,NULL,wed,3,3,1,33.33
+housemaid,university.degree,25 - 34,jun,NULL,NULL,tue,2,3,1,33.33
+technician,professional.course,<25,may,NULL,NULL,wed,3,3,1,33.33
+student,basic.9y,25 - 34,may,NULL,NULL,mon,1,3,1,33.33
+entrepreneur,basic.6y,35 - 49,jun,NULL,NULL,wed,3,3,1,33.33
+management,university.degree,35 - 49,jun,NULL,NULL,tue,2,18,6,33.33
+services,basic.9y,50 - 64,may,NULL,NULL,thu,4,3,1,33.33
+technician,high.school,50 - 64,may,NULL,NULL,tue,2,3,1,33.33
+management,professional.course,25 - 34,may,NULL,NULL,thu,4,3,1,33.33
+retired,basic.9y,50 - 64,may,NULL,NULL,thu,4,3,1,33.33
+entrepreneur,university.degree,50 - 64,may,NULL,NULL,wed,3,3,1,33.33
+student,basic.9y,25 - 34,may,NULL,NULL,wed,3,3,1,33.33
+management,basic.4y,25 - 34,may,NULL,NULL,tue,2,3,1,33.33
+admin.,high.school,<25,jun,NULL,NULL,mon,1,3,1,33.33
+services,unknown,35 - 49,may,NULL,NULL,tue,2,3,1,33.33
+blue-collar,high.school,50 - 64,jun,NULL,NULL,tue,2,3,1,33.33
+admin.,basic.9y,35 - 49,jun,NULL,NULL,tue,2,3,1,33.33
+technician,basic.9y,50 - 64,may,NULL,NULL,wed,3,3,1,33.33
+student,university.degree,35 - 49,jun,NULL,NULL,mon,1,3,1,33.33
+student,high.school,<25,jun,NULL,NULL,wed,3,9,3,33.33
+blue-collar,professional.course,35 - 49,jun,NULL,NULL,wed,3,6,2,33.33
+technician,high.school,50 - 64,may,NULL,NULL,thu,4,3,1,33.33
+admin.,unknown,50 - 64,may,NULL,NULL,thu,4,3,1,33.33
